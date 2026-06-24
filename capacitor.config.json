@@ -1,0 +1,6 @@
+{
+  "appId": "com.bhavasetu.app",
+  "appName": "BhavaSetu",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
